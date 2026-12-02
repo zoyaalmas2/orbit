@@ -1,0 +1,105 @@
+NASA imagery used in the startup mission cards:
+
+- voyager-instruments.jpg — Voyager 2 Spacecraft Instruments, NASA/JPL-Caltech (PIA22915)
+  https://images.nasa.gov/details/PIA22915
+- iss-earth.jpg — Earth Observation from the International Space Station, NASA/JSC (iss045e013851)
+  https://images.nasa.gov/details/iss045e013851
+- carina-nebula.jpg — Webb NIRCam Cosmic Cliffs in the Carina Nebula, NASA/ESA/CSA/STScI
+  https://images.nasa.gov/details/carina_nebula
+- apollo-moon.jpg — Apollo 11 Moon surface photograph AS11-37-5545, NASA/JSC
+  https://images.nasa.gov/details/as11-37-5545
+
+NASA imagery is generally available for public use under NASA's media usage guidelines;
+third-party credits are retained above where applicable.
+
+Celestial Library images:
+
+- europa-galileo-mosaic.jpg — Europa Stunning Surface, NASA/JPL-Caltech/SETI Institute (PIA19048)
+  https://images.nasa.gov/details/PIA19048
+- titan-cassini-mosaic.jpg — Titan Mosaic: The Surface Under the Haze, NASA/JPL-Caltech/University of Arizona (PIA22770)
+  https://images.nasa.gov/details/PIA22770
+- sun-prominences.jpg — Twisting Prominences, NASA/GSFC/Solar Dynamics Observatory (PIA22661)
+  https://images.nasa.gov/details/PIA22661
+- m87-black-hole-system.jpg — Spitzer Captures Messier 87, NASA/JPL-Caltech/IPAC/Event Horizon Telescope Collaboration (PIA23122)
+  https://images.nasa.gov/details/PIA23122
+- milky-way-spitzer.jpg — GLIMPSE the Galaxy All the Way Around, NASA/JPL-Caltech/University of Wisconsin (PIA17996)
+  https://images.nasa.gov/details/PIA17996
+- celestial-library-background.jpg — Hubble Frontier Fields parallel-field observation, NASA/ESA/HST Frontier Fields team
+  https://images.nasa.gov/details/GSFC_20171208_Archive_e001651
+
+Space History slide images:
+
+- src/assets/space-history/sputnik-1.jpg — Sputnik 1 model at the Korolev Museum, NASA/Victor Zelentsov (jsc2012e224533)
+  https://images.nasa.gov/details/jsc2012e224533
+- src/assets/space-history/sputnik-archive.jpg — Sputnik 1 mock-up at the 1975 Paris Air Show, NASA (S76-22361)
+  https://images.nasa.gov/details/S76-22361
+- apollo-moon.jpg — Apollo 11 Moon surface photograph AS11-37-5545, NASA/JSC
+  https://images.nasa.gov/details/as11-37-5545
+- src/assets/space-history/apollo-launch.jpg — Apollo 11 Saturn V rollout photograph, NASA/Marshall Space Flight Center (6975606)
+  https://images.nasa.gov/details/6975606
+- src/assets/space-history/hubble-deployment.jpg — Hubble Space Telescope deployment from Space Shuttle Discovery, NASA (90pc1027)
+  https://images.nasa.gov/details/90pc1027
+- src/assets/space-history/hubble-checkout.jpg — Hubble pre-deployment checkout during STS-31, NASA/JSC (s31-10-017)
+  https://images.nasa.gov/details/s31-10-017
+- src/assets/space-history/webb-launch.jpg — James Webb Space Telescope launch, NASA/Bill Ingalls (NHQ202112250016)
+  https://images.nasa.gov/details/NHQ202112250016
+- src/assets/space-history/webb-launch-second-angle.jpg — James Webb Space Telescope launch, NASA/Bill Ingalls (NHQ202112250011)
+  https://images.nasa.gov/details/NHQ202112250011
+
+Additional offline mission-photo archive images:
+
+- src/assets/space-history/sputnik-korolev-archive.jpg — Sputnik exhibit at the Korolev Museum, NASA/JSC (JSC2012E242601)
+  https://images.nasa.gov/details/jsc2012e242601
+- src/assets/space-history/sputnik-smithsonian.jpg — Sputnik I replica at the Smithsonian National Air and Space Museum, Smithsonian Institution
+  https://www.nasa.gov/history/dawn-of-the-space-age/
+- src/assets/space-history/explorer1-launch.jpg — Jupiter-C launch for Explorer 1, NASA (0100075)
+  https://images.nasa.gov/details/0100075
+- src/assets/space-history/explorer1-control-room.jpg — Explorer 1 launch control room, NASA
+  https://www.nasa.gov/history/dawn-of-the-space-age/
+- src/assets/space-history/echo1-inflation.jpg — Echo 1 satellite inflation tests, NASA Langley (LRC-1958-B701_P-03598)
+  https://images.nasa.gov/details/LRC-1958-B701_P-03598
+- src/assets/space-history/early-subsatellite-test.jpg — Early 30-inch experimental sub-satellite heat test, NASA Langley (LRC-1957-B701_P-03113)
+  https://images.nasa.gov/details/LRC-1957-B701_P-03113
+- src/assets/space-history/apollo-armstrong-portrait.jpg — Apollo 11 commander Neil Armstrong, NASA/JSC (S69-31741)
+  https://images.nasa.gov/details/S69-31741
+- src/assets/space-history/apollo-aldrin-eva.jpg — Buzz Aldrin during Apollo 11 lunar EVA, NASA (AS11-40-5903)
+  https://images.nasa.gov/details/as11-40-5903
+- src/assets/space-history/apollo-armstrong-lunar-module.jpg — Neil Armstrong working beside the Apollo 11 lunar module, NASA/JSC
+  https://www.nasa.gov/missions/apollo/apollo-11/
+- src/assets/space-history/apollo-mission-control.jpg — Mission Control during Apollo 11 lunar EVA, NASA/JSC (S69-39593)
+  https://images.nasa.gov/details/S69-39593
+- src/assets/space-history/apollo-collins-training.jpg — Michael Collins during Apollo 11 preflight training, NASA/KSC (6900552)
+  https://images.nasa.gov/details/6900552
+- src/assets/space-history/apollo-saturn-assembly.jpg — Saturn V S-IVB assembly for Apollo 11, NASA/KSC (6974206)
+  https://images.nasa.gov/details/6974206
+- src/assets/space-history/apollo-lunar-ascent.jpg — Apollo 11 lunar module ascent stage approaching the command module, NASA/JSC
+  https://www.nasa.gov/missions/apollo/apollo-11/
+- src/assets/space-history/hubble-crew-portrait.jpg — STS-31 crew portrait aboard Discovery, NASA/JSC (S31-12-031)
+  https://images.nasa.gov/details/S31-12-031
+- src/assets/space-history/hubble-sts31-launch.jpg — Discovery liftoff on STS-31, NASA/KSC (S90-44867)
+  https://images.nasa.gov/details/S90-44867
+- src/assets/space-history/hubble-antenna-deployment.jpg — Hubble high-gain antenna deployment, NASA/JSC (S31-03-002)
+  https://images.nasa.gov/details/s31-03-002
+- src/assets/space-history/hubble-orbit-checkout.jpg — Hubble above Discovery's payload bay, NASA/JSC (S31-71-095)
+  https://images.nasa.gov/details/s31-71-095
+- src/assets/space-history/hubble-shriver-bolden.jpg — Loren Shriver and Charles Bolden before STS-31, NASA/KSC (KSC-90PC-0468)
+  https://images.nasa.gov/details/KSC-90PC-0468
+- src/assets/space-history/hubble-crew-tcdt.jpg — STS-31 crew preparations, NASA/KSC (KSC-90PC-0467)
+  https://images.nasa.gov/details/KSC-90PC-0467
+- src/assets/space-history/webb-cleanroom.jpg — Webb telescope in the NASA Goddard clean room, NASA/GSFC (GSFC_20171208_Archive_e000357)
+  https://images.nasa.gov/details/GSFC_20171208_Archive_e000357
+- src/assets/space-history/webb-mirror-halfway.jpg — Installation of Webb's ninth primary mirror segment, NASA/GSFC (GSFC_20171208_Archive_e000494)
+  https://images.nasa.gov/details/GSFC_20171208_Archive_e000494
+- src/assets/space-history/webb-mirrors-delivered.jpg — Webb flight mirror segments delivered to NASA, NASA/GSFC (GSFC_20171208_Archive_e001653)
+  https://images.nasa.gov/details/GSFC_20171208_Archive_e001653
+- src/assets/space-history/webb-john-mather.jpg — Project scientist John Mather with Webb, NASA/GSFC (GSFC_20171208_Archive_e000348)
+  https://images.nasa.gov/details/GSFC_20171208_Archive_e000348
+- src/assets/space-history/webb-sunshield-test.jpg — Webb sunshield inspection, NASA/GSFC (GSFC_20171208_Archive_e000644)
+  https://images.nasa.gov/details/GSFC_20171208_Archive_e000644
+- src/assets/space-history/webb-first-science-image.webp — Webb's first deep field of SMACS 0723, NASA/ESA/CSA/STScI
+  https://science.nasa.gov/mission/webb/science-overview/
+
+Universe History and Formation page:
+
+- NASA WMAP nine-year full-sky cosmic microwave background map — NASA/WMAP Science Team
+  https://science.nasa.gov/mission/wmap/wmap-overview/
